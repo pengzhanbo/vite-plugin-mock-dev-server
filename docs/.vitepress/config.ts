@@ -6,7 +6,6 @@ import groupIcons from './plugins/group-icons.js'
 import llmstxt from './plugins/llmstxt.js'
 
 const vitepressConfig: UserConfig<DefaultTheme.Config> = defineConfig({
-  plugins: [npmTo(['npm', 'pnpm', 'yarn', 'deno', 'bun']), fileTree(), groupIcons(), llmstxt()],
   title: 'Mock-Dev-Server',
   lastUpdated: true,
   cleanUrls: true,
@@ -22,6 +21,12 @@ const vitepressConfig: UserConfig<DefaultTheme.Config> = defineConfig({
   sitemap: {
     hostname: 'https://vite-plugin-mock-dev-server.netlify.app',
   },
+  plugins: [
+    npmTo(['npm', 'pnpm', 'yarn', 'deno', 'bun']),
+    fileTree({ icon: 'colorful', expandedIcon: true }),
+    groupIcons(),
+    llmstxt(),
+  ],
   themeConfig: {
     logo: '/logo.png',
     socialLinks: [

@@ -9,6 +9,7 @@
     "docs:preview": "vitepress preview ."
   },
   "devDependencies": {
+    "@iconify-json/vscode-icons": "catalog:dev",
     "vitepress": "catalog:dev",
     "vitepress-plugin-file-tree": "catalog:dev",
     "vitepress-plugin-group-icons": "catalog:dev",
