@@ -188,7 +188,7 @@ catalogs:
       version: 1.2.110
     '@pengzhanbo/oxc-config':
       specifier: ^2.15.3
-      version: 2.15.3
+      version: 2.15.4
     '@tailwindcss/vite':
       specifier: ^4.3.5
       version: 4.3.5
@@ -380,7 +380,7 @@ importers:
     devDependencies:
       '@pengzhanbo/oxc-config':
         specifier: catalog:dev
-        version: 2.15.3(eslint@10.11.0(jiti@2.7.0))(oxfmt@0.84.0)(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
+        version: 2.15.4(eslint@10.11.0(jiti@2.7.0))(oxfmt@0.84.0)(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
       '@types/co-body':
         specifier: catalog:dev
         version: 6.1.3
@@ -1258,12 +1258,12 @@ packages:
   '@paralleldrive/cuid2@2.3.1':
     resolution: {integrity: sha512-XO7cAxhnTZl0Yggq6jOgjiOHhbgcO4NqFqwSmQpjK3b6TEE6Uj/jfSk6wzYyemh3+I0sHirKSetjQwn5cZktFw==}
 
-  '@pengzhanbo/oxc-config@2.15.3':
-    resolution: {integrity: sha512-S/5s9N7CZeNIzklHEmP2Qh9jwwAwW/wGf/EJ6FrW+3GsKbDnXt4/xV5ef/BR8Mf6NMfUIWjz9KSg9XwDHU/qbA==}
+  '@pengzhanbo/oxc-config@2.15.4':
+    resolution: {integrity: sha512-BEQ3ueXehvj8HYFEXlaM3zUeXibFuUdlXY23PGJZsOCIAqjV6yxDBy9oCSCX6pHYGrqdDVR4bV6Z6kzOyg8oWw==}
     peerDependencies:
-      oxfmt: ^0.82.0
-      oxlint: ^1.97.0
-      oxlint-tsgolint: ^7.0.2009
+      oxfmt: ^0.84.0
+      oxlint: ^1.99.0
+      oxlint-tsgolint: ^7.1.2000
 
   '@pengzhanbo/utils@3.12.0':
     resolution: {integrity: sha512-7FO3v0z0FcAmWbVaG0UTd0nrKAtR+FdJ3Uoa7CGAO790Y9bsTyoDGn/FHhFZq5bNRWaq9FiwyA7SiKD4fdwm9Q==}
@@ -4014,7 +4014,7 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.8.0
 
-  '@pengzhanbo/oxc-config@2.15.3(eslint@10.11.0(jiti@2.7.0))(oxfmt@0.84.0)(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))':
+  '@pengzhanbo/oxc-config@2.15.4(eslint@10.11.0(jiti@2.7.0))(oxfmt@0.84.0)(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))':
     dependencies:
       eslint-plugin-regexp: 3.3.3(eslint@10.11.0(jiti@2.7.0))
       oxfmt: 0.84.0
