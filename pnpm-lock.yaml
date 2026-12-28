@@ -287,7 +287,7 @@ catalogs:
       version: 1.8.2
     vitepress-plugin-llms:
       specifier: ^1.15.0
-      version: 1.15.0
+      version: 1.16.0
     vitepress-plugin-npm-to:
       specifier: ^0.15.0
       version: 0.15.0
@@ -458,7 +458,7 @@ importers:
         version: 1.8.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       vitepress-plugin-llms:
         specifier: catalog:dev
-        version: 1.15.0
+        version: 1.16.0
       vitepress-plugin-npm-to:
         specifier: catalog:dev
         version: 0.15.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2))
@@ -3422,8 +3422,8 @@ packages:
       vite:
         optional: true
 
-  vitepress-plugin-llms@1.15.0:
-    resolution: {integrity: sha512-WuYhR+WCNJSwSlZFdkisS94/7o1Tt+DSngUgq65zxCDM7CroquAGzuNl3BQhAaXno2uoBTmjzDD47LzRwsFhww==}
+  vitepress-plugin-llms@1.16.0:
+    resolution: {integrity: sha512-T5kqG6ANrzitqMOu7Sl5oAx6K9MNM2KlnafGISPp2YRVkBXC2WQkC/Nhw4aYJWtfk75W/2TjeX4HB41MWoyd/A==}
     engines: {node: '>=18'}
 
   vitepress-plugin-npm-to@0.15.0:
@@ -5996,7 +5996,7 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
       unist-util-is: 6.0.1
-      unist-util-visit-parents: 6.0.2
+      unist-util-visit-parents: 6.1.0
 
   unist-util-stringify-position@4.0.0:
     dependencies:
@@ -6143,7 +6143,7 @@ snapshots:
     optionalDependencies:
       vite: 8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
-  vitepress-plugin-llms@1.15.0:
+  vitepress-plugin-llms@1.16.0:
     dependencies:
       '@11ty/gray-matter': 3.0.0
       markdown-it: 14.3.2
