@@ -185,7 +185,7 @@ catalogs:
   dev:
     '@iconify-json/vscode-icons':
       specifier: ^1.2.110
-      version: 1.2.110
+      version: 1.2.111
     '@pengzhanbo/oxc-config':
       specifier: ^2.15.3
       version: 2.15.3
@@ -446,13 +446,13 @@ importers:
     devDependencies:
       '@iconify-json/vscode-icons':
         specifier: catalog:dev
-        version: 1.2.110
+        version: 1.2.111
       vitepress:
         specifier: catalog:dev
         version: 2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1)
       vitepress-plugin-file-tree:
         specifier: catalog:dev
-        version: 0.15.0(@iconify-json/vscode-icons@1.2.110)(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2))
+        version: 0.15.0(@iconify-json/vscode-icons@1.2.111)(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2))
       vitepress-plugin-group-icons:
         specifier: catalog:dev
         version: 1.8.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -916,8 +916,8 @@ packages:
   '@iconify-json/simple-icons@1.2.101':
     resolution: {integrity: sha512-MXJkMZDancJ/9I+Bgdthi9kXvn3AwWStxoTHwEPwAFQ9kMLBASO1BSstg52fNtjXeizm1Wi91R+QnWxNGkWHPQ==}
 
-  '@iconify-json/vscode-icons@1.2.110':
-    resolution: {integrity: sha512-OIrmMV61qFckgFIuJbnH+EQ3PR2+wWeiaP/2A7TDlEFccaOMl31ZPdVOJCqGsusEc8fnzAg3pSSxXkGeJp4ZCA==}
+  '@iconify-json/vscode-icons@1.2.111':
+    resolution: {integrity: sha512-deAizf04tiZumbeGo+9agKGR8QmbS+RpjthETZnH2hJhDRctrs9EiixuaR/+tGbELkMCTpt1m32IodcjEx8TQQ==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -3821,7 +3821,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/vscode-icons@1.2.110':
+  '@iconify-json/vscode-icons@1.2.111':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -6108,7 +6108,7 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitepress-plugin-file-tree@0.15.0(@iconify-json/vscode-icons@1.2.110)(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2)):
+  vitepress-plugin-file-tree@0.15.0(@iconify-json/vscode-icons@1.2.111)(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2)):
     dependencies:
       '@iconify/utils': 3.1.8
       '@pengzhanbo/utils': 3.12.0
@@ -6120,7 +6120,7 @@ snapshots:
       vitepress-tuck: 0.15.0(esbuild@0.28.2)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(postcss@8.5.30)(typescript@7.1.2)(yaml@2.9.1))(vue@3.5.43(typescript@7.1.2))
       vue: 3.5.43(typescript@7.1.2)
     optionalDependencies:
-      '@iconify-json/vscode-icons': 1.2.110
+      '@iconify-json/vscode-icons': 1.2.111
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@nuxt/kit'
@@ -6138,7 +6138,7 @@ snapshots:
   vitepress-plugin-group-icons@1.8.2(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@iconify-json/logos': 1.2.15
-      '@iconify-json/vscode-icons': 1.2.110
+      '@iconify-json/vscode-icons': 1.2.111
       '@iconify/utils': 3.1.7
     optionalDependencies:
       vite: 8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
